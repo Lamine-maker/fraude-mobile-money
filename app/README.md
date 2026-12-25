@@ -3,4 +3,4 @@
 2. `pip install -r requirements.txt`
 3. `streamlit run app.py`
 
-Lien en ligne : (à compléter)
+Lien en ligne : https://fraude-mobile-money-dgaak7dxdhu5s2arz7gbfj.streamlit.app/
